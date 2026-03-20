@@ -10,6 +10,8 @@ namespace а
     {
         static void Main(string[] args)
         {
+            Console.Write("A");
+            Console.Write("B");
         }
     }
 }
